@@ -1,6 +1,6 @@
 [![Sudhanshu Kumar — C++17, data structures and algorithms. The maximum subarray [4, −1, 2, 1] sums to 6.](./assets/maximum-subarray.svg)](https://github.com/Sudhanshu7856/cpp-dsa-practice/blob/3bd85c9b29edaa1b6adadb619ac78dd4c0089aec/practice.cpp#L27-L37)
 
-I’m a B.Tech student interested in software engineering and natural language processing. I use **C++** to test how algorithms handle edge cases such as duplicates and all-negative arrays.
+I’m a B.Tech student interested in software engineering. I use **C++** to test how algorithms handle edge cases such as duplicates and all-negative arrays.
 
 ### [C++ DSA Practice](https://github.com/Sudhanshu7856/cpp-dsa-practice) &nbsp; [![C++ checks](https://github.com/Sudhanshu7856/cpp-dsa-practice/actions/workflows/cpp.yml/badge.svg)](https://github.com/Sudhanshu7856/cpp-dsa-practice/actions/workflows/cpp.yml)
 
@@ -20,3 +20,8 @@ A subarray must be contiguous. Keeping `−1` connects `4` to `[2, 1]`. We give 
 [See both test cases](https://github.com/Sudhanshu7856/cpp-dsa-practice/blob/3bd85c9b29edaa1b6adadb619ac78dd4c0089aec/practice.cpp#L77-L78) · [View the latest test runs](https://github.com/Sudhanshu7856/cpp-dsa-practice/actions/workflows/cpp.yml)
 
 </details>
+
+### Education
+
+**B.Tech in Computer Science and Engineering (CSE)**  
+Amity University Noida · Class of 2027
